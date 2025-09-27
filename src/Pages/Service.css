@@ -1,0 +1,49 @@
+
+/* Page background */
+.cards-section {
+  background-color: #0d0e0d; /* Dark page background */
+  padding-top: 6rem;   /* More top space */
+  padding-bottom: 6rem; /* More bottom space */
+  color: #ffffff; /* Default text color */
+}
+
+/* Service Card */
+.service-card {
+  background-color: #0f0e0f; /* Card background */
+  border-radius: 20px; /* Slightly more rounded */
+  padding: 2rem; /* More padding inside card */
+  margin: 1.5rem 0; /* Top and bottom margin for spacing between cards */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4); /* Slightly stronger shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-7px); /* Slightly higher lift on hover */
+  box-shadow: 0 10px 25px rgba(26, 25, 25, 0.5); /* Stronger shadow on hover */
+}
+
+/* Card title */
+.service-card h5 {
+  color: #4d4d4a; /* Highlight color for titles */
+  font-family: 'Roboto', sans-serif;
+  margin-bottom: 1rem; /* Space below title */
+}
+
+/* Summary and description text */
+.service-card p {
+  color: #ffffff;
+  font-family: 'Arial', sans-serif;
+  margin-bottom: 0.75rem; /* Space between paragraphs */
+}
+
+/* Read More link */
+.service-card a {
+  color: #292b2c;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.service-card a:hover {
+  text-decoration: underline;
+}
